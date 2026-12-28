@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root { --ink: #e9eee9; --muted: #a9bbb7; --bg: #10232a; --panel: #19333a; --line: #34545a; --mint: #a7e4c4; --yellow: #f3cb7c; --coral: #ff9a83; }
+.slidev-layout { background: var(--bg); color: var(--ink); font-family: 'DM Sans', sans-serif; padding: 46px 62px; }
+.slidev-layout h1, .slidev-layout h2, .slidev-layout h3 { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.035em; color: var(--ink); }
+.slidev-layout h1 { font-size: 41px; line-height: 1.12; font-weight: 600; margin: 0 0 12px; }
+.slidev-layout h2 { font-size: 28px; line-height: 1.2; margin: 0; }
+.slidev-layout p { margin: 0; line-height: 1.4; }
+.slidev-layout strong { color: var(--mint); font-weight: 700; }
+.eyebrow { color: var(--mint); font-size: 13px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; margin-bottom: 20px; }
+.sub { font-size: 19px; color: var(--muted); margin-top: 12px !important; }
+.foot { position: absolute; bottom: 24px; left: 62px; right: 62px; display: flex; justify-content: space-between; color: #829b98; font-size: 12px; }
+.title-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; height: 100%; }
+.title-grid h1 { font-size: 55px; line-height: 1.04; }
+.title-grid .sub { font-size: 21px; max-width: 470px; }
+.title-art { border: 1px solid var(--line); border-radius: 20px; padding: 26px; background: var(--panel); }
+.title-art svg { width: 100%; display: block; }
+.title-art svg text { font-size: 14px; }
+.rule { height: 2px; background: var(--mint); width: 58px; margin: 24px 0; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 38px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+.card h3 { font-size: 22px; margin: 0 0 12px; }
+.card p { font-size: 18px; color: var(--muted); }
+.card .big { color: var(--ink); font-family: 'Space Grotesk', sans-serif; font-size: 50px; line-height: 1; font-weight: 600; margin-bottom: 12px; }
+.pill { display: inline-block; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--mint); border: 1px solid #5b8d7f; border-radius: 30px; padding: 5px 10px; }
+.flow { display: flex; align-items: stretch; gap: 12px; margin-top: 48px; }
+.flow .step { flex: 1; background: var(--panel); border: 1px solid var(--line); border-radius: 15px; padding: 19px; }
+.step .num { color: var(--mint); font-size: 13px; letter-spacing: .1em; margin-bottom: 17px; }
+.step h3 { font-size: 20px; margin: 0 0 9px; }
+.step p { font-size: 15px; color: var(--muted); }
+.arrow { align-self: center; color: var(--yellow); font-size: 24px; }
+.caption { color: var(--muted); font-size: 15px; margin-top: 19px !important; }
+.metric-row { display: flex; gap: 13px; margin-top: 32px; }
+.metric { flex: 1; background: var(--panel); border-radius: 14px; padding: 21px 18px; border-top: 3px solid var(--mint); }
+.metric:nth-child(2) { border-color: var(--coral); }
+.metric:nth-child(3) { border-color: var(--yellow); }
+.metric:nth-child(4) { border-color: #9daeb4; }
+.metric .value { font-family: 'Space Grotesk', sans-serif; font-size: 46px; line-height: 1; font-weight: 600; }
+.metric .label { font-size: 15px; color: var(--muted); margin-top: 12px; }
+.band { border-left: 3px solid var(--yellow); padding: 12px 18px; background: #1a3034; font-size: 18px; margin-top: 26px; }
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 42px; margin-top: 30px; align-items: center; }
+.bar-label { display: flex; justify-content: space-between; font-size: 16px; margin-bottom: 7px; }
+.bar-track { background: #29444a; border-radius: 8px; height: 25px; margin-bottom: 22px; overflow: hidden; }
+.bar { height: 100%; border-radius: 8px; background: var(--mint); }
+.bar.after { background: var(--yellow); }
+.tiny { color: var(--muted); font-size: 13px; line-height: 1.4; }
+.list { display: grid; gap: 15px; margin-top: 32px; }
+.list-item { display: flex; gap: 15px; align-items: flex-start; font-size: 19px; }
+.dot { width: 10px; height: 10px; border-radius: 50%; background: var(--mint); flex: none; margin-top: 9px; }
+.quote { font-family: 'Space Grotesk', sans-serif; font-size: 35px; line-height: 1.2; max-width: 750px; margin-top: 42px; }
+.quote strong { color: var(--mint); }
