@@ -1,6 +1,6 @@
 # AI, performance, and scientific software
 
-This Slidev presentation is based on the Artificial Intelligence for Scientific Research project report. The ten slides include speaker notes for a ten-minute talk.
+This Slidev presentation is based on the Artificial Intelligence for Scientific Research project report. The eleven slides include speaker notes for a ten-minute talk.
 
 ## Run locally
 
